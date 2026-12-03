@@ -1,131 +1,18 @@
-# Wayback salvage: https://perceptivehealing.com/
+# Wayback scrape index — perceptivehealing.com
 
-- Capture: 20260718173511
-- Snapshot: <https://web.archive.org/web/20260718173511/https://perceptivehealing.com>
-- Note: recovered via full-body fallback pass
+Raw salvage from web.archive.org for reference only. Source pages were Drupal. Organized picks and flags live in `salvage-notes.md`; original page HTML preserved in `raw/`.
 
----
-
-Skip to main content
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
- - Home- About- Experience- Services- Schedule an appointment- Courses- Login
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
- 
- 
-
- 
- 
- 
-
- 
- 
- 
-
- 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
-## Energy Healing
-
- 
- 
-
- 
-## Massage Therapy
-
- 
- 
-
- 
-## Mentoring
-
- 
- 
-
- 
- 
-
- 
- 
- 
- 
- 
- 
-
- 
- 
-
-Reality is not based on your perception, but your perception creates your reality. To heal effectively, you must first change your perception.
+- `/` — scraped (full-body pass, capture 20260718173511) → `home.md`
+- `/about` — scraped, capture 20260718183042
+- `/services` — scraped, capture 20260718184139
+- `/massage-therapy` — scraped (full-body pass), capture 20260810104647
+- `/energy-healing` — scraped, capture 20260810102850
+- `/mentoring` — scraped, capture 20260810114404 (thin — newer redesign, mostly empty; raw in `raw/`)
+- `/meridian-health` — scraped, capture 20260718181456
+- `/intuitive-muscle-testing` — scraped, capture 20250912034132
+- `/experience` — scraped (full-body pass), capture 20260718172014
+- `/courses` — scraped, capture 20260612043815 (product forms only, no copy)
+- `/manifesting-mastery` — scraped (full-body pass), capture 20190820082549
+- `/doula-services` — scraped, capture 20161030223407
+- `/form/schedule-appointment` — scraped (full-body pass), capture 20150219112343
+- Not captured: dedicated /testimonials, /contact, /rates, /blog — no 200 snapshots

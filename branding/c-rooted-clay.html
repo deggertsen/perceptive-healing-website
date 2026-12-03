@@ -44,7 +44,7 @@
   .hero { padding: 40px 0 80px; }
   .hero h1 { font-family: var(--display); font-weight: 400; font-size: clamp(64px, 11vw, 168px); line-height: .9; letter-spacing: -.03em; }
   .hero h1 em { color: var(--clay); }
-  .hero .grid { display: grid; grid-template-columns: 1fr 1.1fr 1fr; gap: 36px; align-items: end; margin-top: -40px; }
+  .hero .grid { display: grid; grid-template-columns: 1fr 1.1fr 1fr; gap: 36px; align-items: end; margin-top: 28px; }
   .hero .blob { aspect-ratio: 4/5; overflow: hidden; border-radius: 58% 42% 46% 54% / 44% 52% 48% 56%; }
   .hero .blob img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
   .hero .side { padding-bottom: 24px; }
@@ -183,5 +183,6 @@
   </div>
 </footer>
 <a class="back" href="index.html">← All concepts</a>
+<script>if (window.self !== window.top) document.querySelector(".back").remove();</script>
 </body>
 </html>
