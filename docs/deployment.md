@@ -3,7 +3,7 @@
 Live setup as of 2026-12-03.
 
 - Account: Transcend Systems (David's Cloudflare account, holds the `perceptivehealing.com` zone)
-- Project: `perceptive-healing`, production branch `main`
+- Project: `perceptive-healing` (Pages project names are not renamable — repo is `perceptive-healing-website`, project keeps the original name), production branch `main`
 - Production URL: https://perceptive-healing.pages.dev
 - Deploy method: direct upload (no build step)
   - `wrangler pages deploy public --project-name perceptive-healing` from the repo root

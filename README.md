@@ -1,4 +1,4 @@
-# perceptive-healing
+# perceptive-healing-website
 
 Static site for **Perceptive Healing** — Melissa's massage therapy, bodywork/somatic healing, and life coaching practice. Deployed on Cloudflare Pages, custom domain `perceptivehealing.com`.
 
