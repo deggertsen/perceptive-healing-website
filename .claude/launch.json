@@ -21,7 +21,7 @@
         "http.server",
         "8790",
         "--directory",
-        "/Volumes/Repos/perceptive-healing-website/public"
+        "public"
       ],
       "port": 8790
     }
