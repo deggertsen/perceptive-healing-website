@@ -4,50 +4,60 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact — Perceptive Healing</title>
-  <meta name="description" content="Contact Perceptive Healing to schedule a session or ask a question." />
+  <meta name="description" content="Book a massage, somatic healing, or life coaching session with Melissa. Email melissa@perceptivehealing.com or call 801-885-1576." />
+  <link rel="canonical" href="https://perceptivehealing.com/contact" />
+  <meta name="theme-color" content="#FBF7F0" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/styles.css" />
 </head>
 <body>
-  <header>
-    <nav aria-label="Main navigation">
-      <a href="/">Home</a>
-      <a href="/about/">About</a>
-      <a href="/services/">Services</a>
-      <a href="/testimonials/">Testimonials</a>
-      <a href="/contact/">Contact</a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/" aria-label="Perceptive Healing home">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="#A87A2C" stroke-width="1.4"><path d="M24 22c-4-4-4-11 0-15 4 4 4 11 0 15z"/><path d="M24 22c-4-4-4-11 0-15 4 4 4 11 0 15z" transform="rotate(-64 24 24)"/><path d="M24 22c-4-4-4-11 0-15 4 4 4 11 0 15z" transform="rotate(64 24 24)"/></g><g stroke="#6F7F5C" stroke-width="1.4"><path d="M24 27v16"/><path d="M24 37c3-4 7-5 10-4-2 4-6 5-10 4z"/></g><circle cx="24" cy="24" r="2.6" fill="#C6923F"/></svg>
+        <span><span class="name">PERCEPTIVE HEALING</span><span class="tag">Embrace Wholeness</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/#about">About</a>
+        <a href="/#services">Services</a>
+        <a href="/#prenatal">Prenatal</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+      <a class="btn" href="/#contact">Book a session</a>
+    </div>
   </header>
 
-  <main>
-    <h1>Contact</h1>
-    <p>Placeholder — reach out to schedule a session or ask about services.</p>
-
-    <!--
-      Form backend: POSTs to the Cloudflare Pages Function route at /api/contact
-      (functions/api/contact.js). Delivery method (email provider, spam protection,
-      Turnstile) is TBD — endpoint currently returns a stub response.
-    -->
-    <form method="POST" action="/api/contact">
-      <label for="name">Name</label>
-      <input type="text" id="name" name="name" required />
-
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" required />
-
-      <label for="phone">Phone (optional)</label>
-      <input type="tel" id="phone" name="phone" />
-
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="6" required></textarea>
-
-      <button type="submit">Send</button>
-    </form>
+  <main id="main">
+    <section class="page">
+      <div class="wrap">
+        <span class="eyebrow">Contact</span>
+        <h1>Book a <em>session.</em></h1>
+        <p>Reach out to schedule a private, one-on-one session or to ask a question about massage, somatic healing, or life coaching.</p>
+        <div class="contact-ways">
+              <a class="way" href="mailto:melissa@perceptivehealing.com?subject=Session%20inquiry"><span class="label">Email</span><span class="value">melissa@perceptivehealing.com</span></a>
+              <a class="way" href="tel:+18018851576"><span class="label">Call or text</span><span class="value">801-885-1576</span></a>
+            </div>
+        <div class="actions"><a class="btn outline" href="/#services">Explore services</a></div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Perceptive Healing. All rights reserved.</p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="logo stacked" href="/" aria-label="Perceptive Healing home">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="#A87A2C" stroke-width="1.4"><path d="M24 22c-4-4-4-11 0-15 4 4 4 11 0 15z"/><path d="M24 22c-4-4-4-11 0-15 4 4 4 11 0 15z" transform="rotate(-64 24 24)"/><path d="M24 22c-4-4-4-11 0-15 4 4 4 11 0 15z" transform="rotate(64 24 24)"/></g><g stroke="#6F7F5C" stroke-width="1.4"><path d="M24 27v16"/><path d="M24 37c3-4 7-5 10-4-2 4-6 5-10 4z"/></g><circle cx="24" cy="24" r="2.6" fill="#C6923F"/></svg>
+        <span><span class="name">PERCEPTIVE HEALING</span><span class="tag">Embrace Wholeness</span></span>
+      </a>
+      <p class="quote">Reality is not based on your perception, but your perception creates your reality.</p>
+      <p class="footer-contact"><a href="mailto:melissa@perceptivehealing.com">melissa@perceptivehealing.com</a><span aria-hidden="true"> · </span><a href="tel:+18018851576">801-885-1576</a></p>
+      <p>&copy; 2026 Perceptive Healing</p>
+    </div>
   </footer>
-
-  <script src="/js/main.js"></script>
 </body>
 </html>
