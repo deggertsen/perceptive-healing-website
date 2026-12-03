@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Concept B · Evening Lace — Perceptive Healing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --navy: #1E2740;      /* midnight navy (her dress) */
+    --navy-2: #2A3554;
+    --ivory: #F5F1EA;     /* lace ivory */
+    --linen: #EAE3D7;
+    --ink: #1E2740;
+    --muted: #5A6278;
+    --copper: #B86A45;    /* auburn / copper */
+    --copper-light: #D9956F;
+    --mist: #A9B6C6;      /* dusty blue */
+    --display: "Fraunces", Georgia, serif;
+    --body: "Work Sans", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--ivory); color: var(--ink); font-family: var(--body); font-size: 16.5px; line-height: 1.75; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+
+  .lace-bg {
+    background-color: var(--navy);
+    background-image:
+      radial-gradient(circle at 12px 12px, rgba(245,241,234,.07) 2px, transparent 2.5px),
+      radial-gradient(circle at 0 0, transparent 9px, rgba(245,241,234,.05) 9.5px, rgba(245,241,234,.05) 10.5px, transparent 11px);
+    background-size: 24px 24px, 24px 24px;
+  }
+
+  header { position: absolute; top: 0; left: 0; right: 0; z-index: 5; padding: 26px 0; color: var(--ivory); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+  .brand svg { width: 40px; height: 40px; }
+  .brand .name { font-family: var(--display); font-size: 22px; font-weight: 400; letter-spacing: .01em; line-height: 1.05; }
+  .brand .name i { color: var(--copper-light); font-weight: 300; }
+  nav { display: flex; gap: 34px; font-size: 13px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
+  nav a { text-decoration: none; opacity: .8; }
+  nav a:hover { opacity: 1; }
+  .btn { display: inline-block; background: var(--copper); color: #fff; text-decoration: none; padding: 15px 30px; font-weight: 600; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; border-radius: 2px; transition: background .2s; }
+  .btn:hover { background: #9E5737; }
+  .btn.line { background: transparent; box-shadow: inset 0 0 0 1px currentColor; }
+  .btn.line:hover { background: rgba(255,255,255,.08); }
+
+  .hero { color: var(--ivory); padding: 150px 0 0; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: end; }
+  .hero .copy { padding-bottom: 120px; }
+  .kicker { display: inline-flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--mist); }
+  .kicker::before { content: ""; width: 36px; height: 1px; background: var(--copper-light); }
+  .hero h1 { font-family: var(--display); font-weight: 300; font-size: clamp(46px, 5.8vw, 82px); line-height: 1.02; letter-spacing: -.01em; margin: 24px 0 28px; }
+  .hero h1 i { color: var(--copper-light); }
+  .hero p { font-size: 18px; color: #C9CEDA; max-width: 28em; margin-bottom: 40px; }
+  .hero .actions { display: flex; gap: 14px; flex-wrap: wrap; }
+  .portrait { position: relative; align-self: stretch; display: flex; align-items: flex-end; }
+  .portrait img { width: 100%; height: 640px; object-fit: cover; object-position: center 22%; border-radius: 300px 300px 0 0; }
+  .portrait .ring { position: absolute; top: -24px; left: 50%; transform: translateX(-50%); width: 112%; aspect-ratio: 1; border: 1px solid rgba(217,149,111,.45); border-radius: 50%; pointer-events: none; }
+
+  .stats { background: var(--linen); }
+  .stats .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .stat { padding: 38px 20px; text-align: center; border-right: 1px solid rgba(30,39,64,.12); }
+  .stat:last-child { border-right: 0; }
+  .stat b { display: block; font-family: var(--display); font-weight: 400; font-size: 40px; color: var(--copper); line-height: 1.1; }
+  .stat span { font-size: 13px; letter-spacing: .08em; color: var(--muted); }
+
+  .about { padding: 120px 0; }
+  .about .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; align-items: center; }
+  .about img { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: center 20%; }
+  .about h2, .services h2, .cta h2 { font-family: var(--display); font-weight: 300; font-size: clamp(34px, 3.8vw, 52px); line-height: 1.1; margin: 18px 0 24px; }
+  .about h2 i, .services h2 i { color: var(--copper); }
+  .about p { color: var(--muted); margin-bottom: 18px; max-width: 34em; }
+  .about .kicker { color: var(--copper); }
+
+  .services { padding: 120px 0; color: var(--ivory); }
+  .services .kicker { color: var(--mist); }
+  .services .head { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 60px; flex-wrap: wrap; }
+  .services .head p { color: #C9CEDA; max-width: 26em; }
+  .list { border-top: 1px solid rgba(245,241,234,.2); }
+  .row { display: grid; grid-template-columns: 80px 1fr 1.3fr 40px; gap: 32px; align-items: center; padding: 36px 0; border-bottom: 1px solid rgba(245,241,234,.2); text-decoration: none; transition: padding .3s; }
+  .row:hover { padding-left: 12px; }
+  .row .num { font-family: var(--display); font-style: italic; color: var(--copper-light); font-size: 22px; }
+  .row h3 { font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1.15; }
+  .row p { color: #C9CEDA; font-size: 15.5px; }
+  .row .arrow { font-size: 22px; color: var(--copper-light); }
+
+  .quote { padding: 120px 0; text-align: center; }
+  .quote blockquote { font-family: var(--display); font-weight: 300; font-style: italic; font-size: clamp(28px, 3.6vw, 46px); line-height: 1.3; max-width: 20em; margin: 0 auto; }
+  .quote .orn { width: 72px; margin: 0 auto 32px; color: var(--copper); }
+
+  .cta { padding: 0 0 120px; }
+  .cta .box { color: var(--ivory); padding: 80px 60px; text-align: center; border-radius: 2px; }
+  .cta p { color: #C9CEDA; margin-bottom: 34px; }
+
+  footer { border-top: 1px solid rgba(30,39,64,.12); padding: 40px 0; font-size: 14px; color: var(--muted); }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  footer .brand { color: var(--navy); }
+  footer .brand .name i { color: var(--copper); }
+
+  .back { position: fixed; right: 16px; bottom: 16px; z-index: 10; background: var(--copper); color: #fff; font-size: 12px; font-weight: 600; padding: 10px 16px; border-radius: 999px; text-decoration: none; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+
+  @media (max-width: 900px) {
+    nav, header .btn { display: none; }
+    .hero { padding-top: 120px; }
+    .hero .wrap, .about .wrap { grid-template-columns: 1fr; gap: 40px; }
+    .hero .copy { padding-bottom: 0; }
+    .portrait img { height: 480px; }
+    .stats .wrap { grid-template-columns: repeat(2, 1fr); }
+    .stat:nth-child(2) { border-right: 0; }
+    .row { grid-template-columns: 48px 1fr; gap: 8px 16px; }
+    .row p { grid-column: 2; }
+    .row .arrow { display: none; }
+    .cta .box { padding: 56px 24px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="22.5" stroke="currentColor" stroke-width="1" opacity=".55"/>
+        <path d="M7 24c5-7.5 11-11 17-11s12 3.5 17 11c-5 7.5-11 11-17 11S12 31.5 7 24z" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="24" cy="24" r="6" fill="#B86A45"/>
+        <circle cx="24" cy="24" r="2" fill="#F5F1EA"/>
+      </svg>
+      <span class="name">Perceptive <i>Healing</i></span>
+    </a>
+    <nav><a href="#">About</a><a href="#">Services</a><a href="#">Testimonials</a><a href="#">Contact</a></nav>
+    <a class="btn line" href="#">Book</a>
+  </div>
+</header>
+
+<section class="hero lace-bg">
+  <div class="wrap">
+    <div class="copy">
+      <span class="kicker">Massage · Somatic · Coaching</span>
+      <h1>Change your perception. <i>Change how you heal.</i></h1>
+      <p>Intuitive, whole-person care from Melissa: bodywork, somatic healing, and life coaching that address the body, the nervous system, and the story you carry.</p>
+      <div class="actions"><a class="btn" href="#">Book a session</a><a class="btn line" href="#">Explore services</a></div>
+    </div>
+    <div class="portrait">
+      <div class="ring"></div>
+      <img src="img/melissa-4735.webp" alt="Melissa smiling in golden evening light" />
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="stat"><b>18+</b><span>Years of bodywork</span></div>
+    <div class="stat"><b>12</b><span>Years teaching massage</span></div>
+    <div class="stat"><b>10+</b><span>Years coaching &amp; speaking</span></div>
+    <div class="stat"><b>1:1</b><span>Private, individual care</span></div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <img src="img/melissa-4721.webp" alt="Portrait of Melissa" />
+    <div>
+      <span class="kicker">Meet Melissa</span>
+      <h2>Knowledge, experience, <i>and intuition</i>.</h2>
+      <p>With a background in midwifery and more than a decade each teaching massage, instructing yoga, and coaching, Melissa brings rare depth to her work.</p>
+      <p>She specializes in prenatal care and eastern modalities, including acupressure and Thai yoga massage, and meets each person exactly where they are.</p>
+      <a class="btn" href="#" style="margin-top:12px">Read her story</a>
+    </div>
+  </div>
+</section>
+
+<section class="services lace-bg">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="kicker">Services</span><h2>Three paths <i>back to balance</i></h2></div>
+      <p>Every session is individual. Many clients move between all three as their healing unfolds.</p>
+    </div>
+    <div class="list">
+      <a class="row" href="#"><span class="num">01</span><h3>Massage Therapy</h3><p>Prenatal and postpartum care, acupressure, and Thai yoga massage, tailored to your body and needs.</p><span class="arrow">→</span></a>
+      <a class="row" href="#"><span class="num">02</span><h3>Bodywork &amp; Somatic Healing</h3><p>IFS-informed touch, movement, breathwork, and craniosacral therapy for stress and stored trauma.</p><span class="arrow">→</span></a>
+      <a class="row" href="#"><span class="num">03</span><h3>Life Coaching</h3><p>Certified 3 Key Elements coaching to clarify values, strengthen relationships, and create lasting change.</p><span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="wrap">
+    <svg class="orn" viewBox="0 0 72 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 12h24M46 12h24"/><path d="M28 12c3-5 5-7 8-7s5 2 8 7c-3 5-5 7-8 7s-5-2-8-7z"/><circle cx="36" cy="12" r="2" fill="currentColor"/></svg>
+    <blockquote>“Reality is not based on your perception, but your perception creates your reality.”</blockquote>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="box lace-bg">
+      <span class="kicker" style="justify-content:center">Begin</span>
+      <h2>Your healing, at your pace.</h2>
+      <p>Reach out to schedule a session or ask a question.</p>
+      <a class="btn" href="#">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="22.5" stroke="currentColor" stroke-width="1" opacity=".55"/><path d="M7 24c5-7.5 11-11 17-11s12 3.5 17 11c-5 7.5-11 11-17 11S12 31.5 7 24z" stroke="currentColor" stroke-width="1.4"/><circle cx="24" cy="24" r="6" fill="#B86A45"/><circle cx="24" cy="24" r="2" fill="#F5F1EA"/></svg>
+      <span class="name">Perceptive <i>Healing</i></span>
+    </a>
+    <p>&copy; 2026 Perceptive Healing · perceptivehealing.com</p>
+  </div>
+</footer>
+<a class="back" href="index.html">← All concepts</a>
+</body>
+</html>

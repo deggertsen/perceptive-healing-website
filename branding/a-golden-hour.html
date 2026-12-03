@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Concept A · Golden Hour — Perceptive Healing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #FBF7F0;        /* cream */
+    --surface: #F3EADB;   /* linen */
+    --ink: #2E3326;       /* moss black */
+    --muted: #5E6452;
+    --primary: #6F7F5C;   /* sage moss */
+    --primary-dark: #55633F;
+    --accent: #C6923F;    /* honey gold */
+    --soft: #E9DCC3;
+    --display: "Cormorant Garamond", Georgia, serif;
+    --body: "Mulish", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.7; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+  header { padding: 22px 0; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--primary-dark); }
+  .brand svg { width: 42px; height: 42px; }
+  .brand .name { font-family: var(--display); font-size: 27px; font-weight: 500; letter-spacing: .02em; line-height: 1; }
+  .brand .name small { display: block; font-family: var(--body); font-size: 10.5px; letter-spacing: .28em; text-transform: uppercase; color: var(--muted); margin-top: 5px; }
+  nav { display: flex; gap: 30px; font-size: 14px; font-weight: 600; letter-spacing: .04em; }
+  nav a { text-decoration: none; color: var(--muted); }
+  nav a:hover { color: var(--primary-dark); }
+  .btn { display: inline-block; background: var(--primary); color: #fff; text-decoration: none; padding: 14px 28px; border-radius: 999px; font-weight: 600; font-size: 14px; letter-spacing: .05em; transition: background .2s; }
+  .btn:hover { background: var(--primary-dark); }
+  .btn.ghost { background: transparent; color: var(--primary-dark); box-shadow: inset 0 0 0 1.5px var(--primary); }
+  .btn.ghost:hover { background: var(--soft); }
+
+  .hero { padding: 40px 0 90px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 64px; align-items: center; }
+  .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: var(--accent); }
+  .hero h1 { font-family: var(--display); font-weight: 500; font-size: clamp(44px, 5.6vw, 76px); line-height: 1.02; margin: 18px 0 24px; color: var(--ink); }
+  .hero h1 em { color: var(--primary); }
+  .hero p.lead { font-size: 19px; color: var(--muted); max-width: 30em; margin-bottom: 36px; }
+  .hero .actions { display: flex; gap: 14px; flex-wrap: wrap; }
+  .arch { position: relative; }
+  .arch img { width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: center 20%; border-radius: 999px 999px 18px 18px; }
+  .arch::before { content: ""; position: absolute; inset: -16px -16px 24px 16px; border: 1.5px solid var(--accent); border-radius: 999px 999px 18px 18px; z-index: -1; }
+  .sun-badge { position: absolute; left: -36px; bottom: 48px; background: var(--bg); border-radius: 999px; padding: 16px 22px; box-shadow: 0 12px 40px rgba(46,51,38,.12); font-size: 13px; line-height: 1.4; }
+  .sun-badge b { font-family: var(--display); font-size: 30px; color: var(--accent); display: block; line-height: 1; font-weight: 600; }
+
+  .intro { background: var(--surface); padding: 96px 0; text-align: center; }
+  .intro p { font-family: var(--display); font-size: clamp(24px, 2.6vw, 33px); line-height: 1.45; max-width: 26em; margin: 0 auto; color: var(--ink); }
+  .intro .sig { font-family: var(--display); font-style: italic; color: var(--primary); font-size: 26px; margin-top: 26px; }
+
+  .services { padding: 110px 0; }
+  .section-head { text-align: center; margin-bottom: 56px; }
+  .section-head h2 { font-family: var(--display); font-weight: 500; font-size: clamp(36px, 4vw, 52px); line-height: 1.1; margin-top: 12px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .card { background: #fff; border-radius: 200px 200px 16px 16px; padding: 64px 34px 38px; text-align: center; border: 1px solid var(--soft); }
+  .card .icon { width: 58px; height: 58px; margin: 0 auto 22px; color: var(--primary); }
+  .card h3 { font-family: var(--display); font-size: 29px; font-weight: 500; margin-bottom: 12px; line-height: 1.15; }
+  .card p { color: var(--muted); font-size: 15.5px; margin-bottom: 22px; }
+  .card a { font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); text-decoration: none; }
+
+  .quote { position: relative; min-height: 460px; display: grid; place-items: center; text-align: center; color: #fff; overflow: hidden; }
+  .quote img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+  .quote::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(46,51,38,.25), rgba(46,51,38,.65)); }
+  .quote blockquote { position: relative; z-index: 1; font-family: var(--display); font-style: italic; font-size: clamp(30px, 4vw, 50px); line-height: 1.2; max-width: 18em; padding: 0 24px; }
+  .quote cite { display: block; font-family: var(--body); font-style: normal; font-size: 12px; letter-spacing: .26em; text-transform: uppercase; margin-top: 24px; color: #F2DDB3; }
+
+  .cta { padding: 110px 0; text-align: center; }
+  .cta h2 { font-family: var(--display); font-weight: 500; font-size: clamp(36px, 4vw, 54px); margin: 12px 0 18px; }
+  .cta p { color: var(--muted); margin-bottom: 34px; }
+
+  footer { background: var(--ink); color: #D9D4C5; padding: 56px 0 40px; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; align-items: center; }
+  footer .brand { color: #F3EADB; }
+  footer .brand .name small { color: #A8AC97; }
+
+  .back { position: fixed; right: 16px; bottom: 16px; z-index: 10; background: var(--ink); color: #fff; font-size: 12px; font-weight: 600; padding: 10px 16px; border-radius: 999px; text-decoration: none; box-shadow: 0 6px 20px rgba(0,0,0,.2); }
+
+  @media (max-width: 880px) {
+    nav { display: none; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 48px; }
+    .arch { max-width: 420px; margin: 0 auto; }
+    .sun-badge { left: -8px; }
+    .cards { grid-template-columns: 1fr; }
+    header .btn { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <path d="M9 44V23a15 15 0 0 1 30 0v21" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="24" cy="27" r="6" fill="#C6923F"/>
+        <path d="M24 15v3M15.5 19l2 2M32.5 19l-2 2" stroke="#C6923F" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M9 37c5-4 10-4 15 0s10 4 15 0" stroke="currentColor" stroke-width="1.8"/>
+      </svg>
+      <span class="name">Perceptive Healing<small>Melissa · Bodywork &amp; Coaching</small></span>
+    </a>
+    <nav><a href="#">About</a><a href="#">Services</a><a href="#">Testimonials</a><a href="#">Contact</a></nav>
+    <a class="btn" href="#">Book a session</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Massage · Somatic Healing · Life Coaching</span>
+      <h1>Healing that meets you <em>where you are.</em></h1>
+      <p class="lead">Body, breath, and mind, woven together. Melissa combines 18 years of hands-on bodywork with intuition and coaching to help you find your own way back to balance.</p>
+      <div class="actions"><a class="btn" href="#">Book a session</a><a class="btn ghost" href="#">Meet Melissa</a></div>
+    </div>
+    <div class="arch">
+      <img src="img/melissa-4721.webp" alt="Melissa smiling in a sunlit meadow" />
+      <div class="sun-badge"><b>18+ years</b>of bodywork &amp; teaching</div>
+    </div>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap">
+    <span class="eyebrow">Welcome</span>
+    <p style="margin-top:22px">Whether you carry chronic pain, are preparing for birth, or simply need a place to rest and be cared for, every session is shaped around your body and your story.</p>
+    <div class="sig">— Melissa</div>
+  </div>
+</section>
+
+<section class="services">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">Ways to work together</span><h2>Care for the whole of you</h2></div>
+    <div class="cards">
+      <article class="card">
+        <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 30c6-2 10-8 14-8s8 6 14 8"/><path d="M14 36c4-1 7-4 10-4s6 3 10 4"/><circle cx="24" cy="14" r="5"/></svg>
+        <h3>Massage Therapy</h3>
+        <p>Prenatal care, acupressure, and Thai yoga massage, tailored to relieve pain and restore ease.</p>
+        <a href="#">Learn more</a>
+      </article>
+      <article class="card">
+        <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M24 40C14 32 10 24 10 17a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 7-4 15-14 23z"/><path d="M17 22h4l2-4 3 8 2-4h3"/></svg>
+        <h3>Bodywork &amp; Somatic Healing</h3>
+        <p>IFS-informed touch, movement, breathwork, and craniosacral therapy to release what the body holds.</p>
+        <a href="#">Learn more</a>
+      </article>
+      <article class="card">
+        <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M24 42V20"/><path d="M24 26c-6 0-10-4-10-10 6 0 10 4 10 10z"/><path d="M24 22c0-6 4-10 10-10 0 6-4 10-10 10z"/><path d="M14 42h20"/></svg>
+        <h3>Life Coaching</h3>
+        <p>Certified 3 Key Elements coach helping you clarify your values and create change that lasts.</p>
+        <a href="#">Learn more</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <img src="img/melissa-4730.webp" alt="" />
+  <blockquote>“Your perception creates your reality. To heal, first change your perception.”<cite>The Perceptive Healing approach</cite></blockquote>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <span class="eyebrow">Begin gently</span>
+    <h2>Ready when you are.</h2>
+    <p>Reach out to schedule a session or ask a question.</p>
+    <a class="btn" href="#">Get in touch</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M9 44V23a15 15 0 0 1 30 0v21" stroke="currentColor" stroke-width="1.8"/><circle cx="24" cy="27" r="6" fill="#C6923F"/><path d="M9 37c5-4 10-4 15 0s10 4 15 0" stroke="currentColor" stroke-width="1.8"/></svg>
+      <span class="name">Perceptive Healing<small>perceptivehealing.com</small></span>
+    </a>
+    <p>&copy; 2026 Perceptive Healing</p>
+  </div>
+</footer>
+<a class="back" href="index.html">← All concepts</a>
+</body>
+</html>

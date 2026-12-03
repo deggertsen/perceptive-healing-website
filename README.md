@@ -8,17 +8,20 @@ Deliberately plain: raw HTML, CSS, and vanilla JavaScript. No framework, no buil
 
 ## Layout
 
-- `index.html`, `contact.html` — pages (more added as content lands)
-- `css/`, `js/` — styles and progressive enhancement
-- `functions/` — Cloudflare Pages Functions (`functions/api/contact.js` handles the contact form)
-- `images/` — optimized web images (see `images/README.md`; originals are NOT committed)
-- `research/` — salvage from the archived old site (Wayback scrape; reference only, not published)
-- `docs/` — deployment notes and decisions
+- `public/` — **the deploy directory.** Only files in here are served by Cloudflare Pages:
+  - `index.html`, `contact.html` — pages (more added as content lands)
+  - `css/`, `js/` — styles and progressive enhancement
+  - `images/` — optimized web images only (pipeline in `docs/image-pipeline.md`; originals are NOT committed)
+- `functions/` — Cloudflare Pages Functions at repo root (`functions/api/contact.js` handles the contact form; auto-detected from the project root on deploy)
+- `research/` — salvage from the archived old site (Wayback scrape; reference only, never deployed)
+- `docs/` — deployment notes, content drafts, decisions
+- Everything outside `public/` must never be deployed — see `docs/deployment.md` (2026-12-03 lesson).
 
 ## Deployment (Cloudflare Pages)
 
 - Production branch: `main`
-- Build command: none (static output at repo root; Pages Functions auto-detected from `functions/`)
+- Build command: none (static output lives in `public/`; Pages Functions auto-detected from `functions/`)
+  - Deploy: `wrangler pages deploy public --project-name perceptive-healing`
 - Custom domains: `perceptivehealing.com` and `www.perceptivehealing.com`
 - Project managed via Wrangler (`wrangler pages`); no secrets live in this repo
 

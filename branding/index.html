@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Branding Concepts — Perceptive Healing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Mulish:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Work+Sans:wght@400;600&family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --bg: #F7F6F3; --ink: #1F1F1C; --muted: #6A6862; --line: #E3E0D9; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: "Inter", system-ui, sans-serif; font-size: 15px; line-height: 1.6; }
+  a { color: inherit; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 0 28px; }
+  header { padding: 56px 0 36px; }
+  header small { font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+  header h1 { font-size: clamp(30px, 4vw, 44px); font-weight: 600; letter-spacing: -.02em; margin: 8px 0 10px; }
+  header p { color: var(--muted); max-width: 46em; }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; padding-bottom: 64px; }
+  .concept { background: #fff; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
+  .preview { position: relative; height: 380px; overflow: hidden; border-bottom: 1px solid var(--line); background: #eee; }
+  .preview iframe { width: 1280px; height: 1188px; border: 0; transform: scale(.32); transform-origin: 0 0; pointer-events: none; }
+  .preview a { position: absolute; inset: 0; }
+  .body { padding: 26px 26px 28px; display: flex; flex-direction: column; gap: 22px; flex: 1; }
+  .title { display: flex; align-items: center; gap: 14px; }
+  .title svg { width: 46px; height: 46px; flex: none; }
+  .title .letter { font-size: 12px; font-weight: 600; letter-spacing: .14em; color: var(--muted); }
+  .title h2 { font-size: 22px; font-weight: 600; letter-spacing: -.01em; line-height: 1.2; }
+  .mood { color: var(--muted); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tags span { font-size: 12px; padding: 4px 10px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); }
+  h3 { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+  .swatches { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .sw { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
+  .sw i { display: block; height: 54px; }
+  .sw b { display: block; font-size: 10.5px; font-weight: 600; padding: 6px 6px 0; }
+  .sw code { display: block; font-size: 10px; color: var(--muted); padding: 0 6px 6px; font-family: ui-monospace, monospace; }
+  .type { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .type .d { font-size: 34px; line-height: 1.1; }
+  .type .b { font-size: 14px; color: var(--muted); margin-top: 8px; }
+  .type .meta { font-size: 11.5px; color: var(--muted); margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); }
+  .why { font-size: 14px; color: var(--muted); }
+  .why b { color: var(--ink); font-weight: 600; }
+  .open { margin-top: auto; display: inline-flex; justify-content: center; padding: 13px 20px; border-radius: 10px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 500; }
+
+  .A .d { font-family: "Cormorant Garamond", serif; font-weight: 500; color: #2E3326; }
+  .A .d em { color: #6F7F5C; }
+  .A .b { font-family: "Mulish", sans-serif; }
+  .B .d { font-family: "Fraunces", serif; font-weight: 300; color: #1E2740; }
+  .B .d em { color: #B86A45; }
+  .B .b { font-family: "Work Sans", sans-serif; }
+  .C .d { font-family: "Instrument Serif", serif; color: #2A2622; }
+  .C .d em { color: #A8532F; }
+  .C .b { font-family: "Outfit", sans-serif; font-weight: 300; }
+
+  .notes { border-top: 1px solid var(--line); padding: 40px 0 72px; color: var(--muted); font-size: 14px; }
+  .notes h2 { font-size: 16px; color: var(--ink); margin-bottom: 10px; }
+  .notes ul { padding-left: 18px; }
+
+  @media (max-width: 1080px) { .grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } .preview iframe { transform: scale(.42); } .preview { height: 460px; } }
+  @media (max-width: 560px) { .preview iframe { transform: scale(.27); } .preview { height: 320px; } .swatches { grid-template-columns: repeat(3, 1fr); } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <small>perceptivehealing.com · Branding round 1</small>
+    <h1>Three directions for Perceptive Healing</h1>
+    <p>Each concept pairs a color palette, typography, and logo mark with a full homepage mockup using Melissa's photos and real bio copy. Click a preview to open the full page. Pieces can be mixed: a palette from one with the layout or logo of another.</p>
+  </div>
+</header>
+
+<main class="wrap grid">
+  <!-- A -->
+  <section class="concept A">
+    <div class="preview"><iframe src="a-golden-hour.html" title="Concept A preview" loading="lazy" tabindex="-1"></iframe><a href="a-golden-hour.html" aria-label="Open Concept A"></a></div>
+    <div class="body">
+      <div class="title">
+        <svg viewBox="0 0 48 48" fill="none" style="color:#55633F"><path d="M9 44V23a15 15 0 0 1 30 0v21" stroke="currentColor" stroke-width="1.8"/><circle cx="24" cy="27" r="6" fill="#C6923F"/><path d="M24 15v3M15.5 19l2 2M32.5 19l-2 2" stroke="#C6923F" stroke-width="1.6" stroke-linecap="round"/><path d="M9 37c5-4 10-4 15 0s10 4 15 0" stroke="currentColor" stroke-width="1.8"/></svg>
+        <div><div class="letter">CONCEPT A</div><h2>Golden Hour</h2></div>
+      </div>
+      <p class="mood">Warm, nurturing, and light, drawn straight from the sunlit meadow in her photos. Soft arches echo a doorway, a sunrise, a safe place to rest.</p>
+      <div class="tags"><span>Nurturing</span><span>Gentle</span><span>Natural</span><span>Prenatal-friendly</span></div>
+      <div><h3>Palette</h3>
+        <div class="swatches">
+          <div class="sw"><i style="background:#FBF7F0"></i><b>Cream</b><code>#FBF7F0</code></div>
+          <div class="sw"><i style="background:#F3EADB"></i><b>Linen</b><code>#F3EADB</code></div>
+          <div class="sw"><i style="background:#6F7F5C"></i><b>Sage moss</b><code>#6F7F5C</code></div>
+          <div class="sw"><i style="background:#C6923F"></i><b>Honey</b><code>#C6923F</code></div>
+          <div class="sw"><i style="background:#2E3326"></i><b>Moss ink</b><code>#2E3326</code></div>
+        </div>
+      </div>
+      <div><h3>Typography</h3>
+        <div class="type"><div class="d">Healing that meets you <em>where you are.</em></div><div class="b">Body text is set in Mulish, open and easy to read.</div><div class="meta">Cormorant Garamond (display) + Mulish (body)</div></div>
+      </div>
+      <p class="why"><b>Logo:</b> a sun rising inside an arch over rolling ground. Shelter, warmth, new beginnings.</p>
+      <a class="open" href="a-golden-hour.html">Open full mockup</a>
+    </div>
+  </section>
+
+  <!-- B -->
+  <section class="concept B">
+    <div class="preview"><iframe src="b-evening-lace.html" title="Concept B preview" loading="lazy" tabindex="-1"></iframe><a href="b-evening-lace.html" aria-label="Open Concept B"></a></div>
+    <div class="body">
+      <div class="title">
+        <svg viewBox="0 0 48 48" fill="none" style="color:#1E2740"><circle cx="24" cy="24" r="22.5" stroke="currentColor" stroke-width="1" opacity=".55"/><path d="M7 24c5-7.5 11-11 17-11s12 3.5 17 11c-5 7.5-11 11-17 11S12 31.5 7 24z" stroke="currentColor" stroke-width="1.4"/><circle cx="24" cy="24" r="6" fill="#B86A45"/><circle cx="24" cy="24" r="2" fill="#F5F1EA"/></svg>
+        <div><div class="letter">CONCEPT B</div><h2>Evening Lace</h2></div>
+      </div>
+      <p class="mood">Deep, calm, and elegant. Midnight navy from her dress, ivory lace, and a copper accent that matches her hair. Feels established and quietly confident.</p>
+      <div class="tags"><span>Grounded</span><span>Elegant</span><span>Trustworthy</span><span>Intuitive</span></div>
+      <div><h3>Palette</h3>
+        <div class="swatches">
+          <div class="sw"><i style="background:#1E2740"></i><b>Midnight</b><code>#1E2740</code></div>
+          <div class="sw"><i style="background:#F5F1EA"></i><b>Ivory lace</b><code>#F5F1EA</code></div>
+          <div class="sw"><i style="background:#B86A45"></i><b>Copper</b><code>#B86A45</code></div>
+          <div class="sw"><i style="background:#A9B6C6"></i><b>Dusty blue</b><code>#A9B6C6</code></div>
+          <div class="sw"><i style="background:#EAE3D7"></i><b>Linen</b><code>#EAE3D7</code></div>
+        </div>
+      </div>
+      <div><h3>Typography</h3>
+        <div class="type"><div class="d">Change your perception. <em>Change how you heal.</em></div><div class="b">Body text is set in Work Sans, clean and steady.</div><div class="meta">Fraunces Light (display) + Work Sans (body)</div></div>
+      </div>
+      <p class="why"><b>Logo:</b> a perceiving eye inside a circle with a copper center. A direct nod to the name "Perceptive."</p>
+      <a class="open" href="b-evening-lace.html">Open full mockup</a>
+    </div>
+  </section>
+
+  <!-- C -->
+  <section class="concept C">
+    <div class="preview"><iframe src="c-rooted-clay.html" title="Concept C preview" loading="lazy" tabindex="-1"></iframe><a href="c-rooted-clay.html" aria-label="Open Concept C"></a></div>
+    <div class="body">
+      <div class="title">
+        <svg viewBox="0 0 48 48" fill="none" style="color:#A8532F"><circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.6"/><circle cx="21" cy="26" r="13" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="28" r="5.5" fill="currentColor"/></svg>
+        <div><div class="letter">CONCEPT C</div><h2>Rooted Clay</h2></div>
+      </div>
+      <p class="mood">Modern, earthy, and energetic. Terracotta, olive, and sand with big editorial type. Leans into the coaching side and appeals to a younger, design-savvy client.</p>
+      <div class="tags"><span>Modern</span><span>Warm</span><span>Confident</span><span>Coaching-forward</span></div>
+      <div><h3>Palette</h3>
+        <div class="swatches">
+          <div class="sw"><i style="background:#F2E9DD"></i><b>Sand</b><code>#F2E9DD</code></div>
+          <div class="sw"><i style="background:#A8532F"></i><b>Terracotta</b><code>#A8532F</code></div>
+          <div class="sw"><i style="background:#4B5536"></i><b>Olive</b><code>#4B5536</code></div>
+          <div class="sw"><i style="background:#E7C3AE"></i><b>Blush clay</b><code>#E7C3AE</code></div>
+          <div class="sw"><i style="background:#2A2622"></i><b>Charcoal</b><code>#2A2622</code></div>
+        </div>
+      </div>
+      <div><h3>Typography</h3>
+        <div class="type"><div class="d">Come home to your <em>body.</em></div><div class="b">Body text is set in Outfit, light and contemporary.</div><div class="meta">Instrument Serif (display) + Outfit (body)</div></div>
+      </div>
+      <p class="why"><b>Logo:</b> offset concentric rings, like a ripple or a breath expanding outward from a center.</p>
+      <a class="open" href="c-rooted-clay.html">Open full mockup</a>
+    </div>
+  </section>
+</main>
+
+<div class="wrap notes">
+  <h2>Notes</h2>
+  <ul>
+    <li>All fonts are free Google Fonts, so there are no licensing costs.</li>
+    <li>Logo marks are first-pass sketches to show direction. The chosen one gets refined into a full lockup, favicon, and social avatar.</li>
+    <li>Photos here are small preview copies with location data removed. Final images get a full optimization pass.</li>
+  </ul>
+</div>
+</body>
+</html>
